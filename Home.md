@@ -77,10 +77,28 @@ This step includes several substeps that includes :
 To help you, a complete wiki page can help you handle this step confidently (TODO : créer la page d'électronique et la documenter).
 In this page you will find all the documentation set up for electronics, example of circuits and the documentation about already set up circuits (like the power supply for example). Do not hesitate any second more before consultating it !
  
+Last advice but not least : remember that a good electronnics ensure you a good robot behaviour and not inconsistent ones, like non predictive acceleration, overheating, crashes, etc. The electronics is maybe the **most important** part of your robot. 
+
 
 ## The software
-## The Cup
+
+The main intelligence of your robot. The software declares what your bot have to do during the matches. This part is also very important during the project, because its kind of coomplex and may requires an adaptation time. In fact, most part ofo the code is already written, and you'll have too adapt it to your use. That implies yoou'll have to read, understand and re-use already written code. And it also implies that every change you make has to be documpented. In that way, the next project team will have minor issues to recode, read and adapt your own one. 
+
+You can find further informations on the dedicated documentation code page which includes advice, good pratices, tutorials and more : //TODO: mettre le lien vers la page de documentation du code.
+
+
 ## TODO during the project
+
+While you and your mates are working on the next robot, it may be difficult to see what to do next or where you can be useful. The first and most important thing to do is think about the complete robot : 
+
+- the actual rules of the cup
+- the actions your robot will have to perform during matches 
+- divide the participants into small sub-teams, each with a clear objective for example the mechanical design of the robot, or the electronics. If you work with more than 4 people on the same thing, it will fast become a real mess to do a great and clean job. 
+- define a clear planning for the entire project, with absolute deadlines and a little temporal margin to anticipate problems
+
+
+## The Cup
+
 ## Help and advice
 
 
