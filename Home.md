@@ -101,5 +101,14 @@ While you and your mates are working on the next robot, it may be difficult to s
 
 ## Help and advice
 
+As you see the entire documentation and wiki are set up in english. That's because every documentation you may find on the Internet will be written in english and you have to get used to read and understand technical docs like this one. Furthermore it can help you in your future work, because every client in aeronautical and widely industrial world will talk with you in this language. 
+
+# Help
+
+For some additionnal help on each part of the robot project, do not ever hesitate to talk to teachers and technical experts of the Pprime laboratory. 
+They can give you precious advice and great expertise espacially on electronics and mechanics inside the robot.
+
+
+For some pro tips and special links, go see this page : //TODO set up the useful link page
 
  
