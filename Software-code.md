@@ -114,13 +114,39 @@ Now you have git correctly installed on your machine, your accredited as a colla
 5. Pull the master branch to have the complete code of the project with `git pull origin master` 
 6. Now you are up-to-date !!
 
+When you have done this you are ready to read the existing code and modify it !
+
 # Read the already existing code
 
+Now that you have the existing code on your personal machine, you can start reading it. The source code of the Ennsmasteel bot is divided into packages grouping the main functionnalities together, like the actuators, communication standards, error managers and more. In order to make it easy to read, you can observ that the code is commented and correctly documented on the Internet. The complete documentation of the code and the robot API can be found at this URL : //TODO insert the api doc url
+
+If you encounter any difficulty reading the code or understandinng it, send a message to your mates and they will be happy to help you !
+
+Once you have read and understand the main parts of the code, you will have to start modifying it. In order to herlp you you'll find a little C++ guide just below.
 
 
 # Coding in C++
 
+The C++ coding language is pretty complex to use and understand at first sight. In order to help you this section is set up for you !
+
 ## General considerations
+
+C++ is a compile language and very powerful when well used ! If you have any knowledge in Object Oriented Programmation you may better understand the following explanations. If you have not, here are some tips and notions : 
+
+1. In OOP, code is not witten in functions but in classes. Each classes embeddes a number of variables and functions inside, that cannot be used outside the class or with other instances. For example : 
+
+```
+class Manager
+{
+public:
+    Manager(Stream* serControllerStream, HardwareSerial* serDebug = &Serial);
+    void Update();
+private:
+    HardwareSerial* serialDebug;
+    Communication comController;
+```
+
+In this class declaration, you can see that Manager is the class name, and two important key words : `public :` and `private`. Those two key words define two different scope. Everything that is public can be called outside the class (for example the robot class can call the function update) and everything that is private cannot. For instance, the robot class cannot call the manager's serialDebug variable, but the manager itself can.
 
 ## Good pratices and advice
 
