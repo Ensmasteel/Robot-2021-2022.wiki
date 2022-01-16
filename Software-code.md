@@ -135,7 +135,7 @@ C++ is a compile language and very powerful when well used ! If you have any kno
 
 1. In OOP, code is not witten in functions but in classes. Each classes embeddes a number of variables and functions inside, that cannot be used outside the class or with other instances. For example : 
 
-```
+```cpp
 class Manager
 {
 public:
@@ -146,10 +146,129 @@ private:
     Communication comController;
 ```
 
-In this class declaration, you can see that Manager is the class name, and two important key words : `public :` and `private`. Those two key words define two different scope. Everything that is public can be called outside the class (for example the robot class can call the function update) and everything that is private cannot. For instance, the robot class cannot call the manager's serialDebug variable, but the manager itself can.
+In this class declaration, you can see that Manager is the class name, and two important key words : `public :` and `private`. Those two key words define two different scope. Everything that is public can be called outside the class (for example the robot class can call the function update) and everything that is private cannot. For instance, the robot class cannot call the manager's serialDebug variable, but the manager itself can. To make it clear, using `Manager manager = Manager(<Param>); manager.HardwareSerial;` is not allowed, whereas using `manager.Update();` is.
+
+
+2. C++ uses a lot of pointers and references. Pointers and references are the most complex thing to understand in C++ language, as in basic C language. To be very simple and quick, a pointer is only a memory adress. Let the memory be an array (a very **LARGE** array) of bytes. When you declare a variable and then a pointer on it, the pointer will be the adress of the variable in the memory. For example, if my memory is an array of size 2 bytes, and i declare a variable `a`, and then a pointer on `a`, if `a` (its value) is stored at the first box of the memory, then the pointer on a will return 1 and not the value of a. This is a great feature when correctly used, and a terrible one when not well used. Bad use of pointers and references can completely crash your code ! In fact, attempting to access to a memory zone that is not allowed to your programm, or not initialized will result as a NullPointerExceptionn for the best case, and as a complete crash with no more information in the worst case ! 
+
+3. The proximity operator `::`. When you use a function or a class that is not declared in the file your coding in, you may obtain some errors in your editor. In order to tell to the editor that the function is correctly declared in another file, you have to use the `::` operator. For example, you have declared the `Update()` function in the `Manager.h` file. To correctly use it in another file, you'll have to invoque it on a Manager class instance, or using `Manager::Update()`. 
+
+For further information, go on the Internet and have a look to courses on C++. Several ones a greatly written, and may provide you better informations and more precisely. 
 
 ## Good pratices and advice
 
+When you're doing code, the main advice we can give you is **TEST TEST TEST and RETEST** everytime. In order to make it easier to you, you can develop some Unit Tests to make sure your code is doing what is asked and working properly. The second main advice is **DOCUMENT YOUR CODE**. Remember that your code will be reviewed by your mates, and by futures students. If they do not understand your code at first sight when they read it, they will lose a precious time that they will not dedicate to coding itslef. In order to set up correct documentation, please have a look to the next section. 
+
+Before any coding action, you may write the algorithm on paper. This will help you setting up your mind correctly and you may directly see some issues you may encounter when coding. Think about everythinng, how it will innteract with the code, how will you code this loop, with which variables and library, etc. This may save you a great amount of time if you take this little reflexion time before starting coding without thinking about what you will do. 
+
+
 ## Documentation
 
+As say above, your code may be documented in order to be read in the future by persons that don't have done it to re use it in other programs. To correctly set your documentation up there is some rules you have to follow : 
+
+1. Document your classes and the purpose of your functions (not the code itself) in the `.h` files, not in `.cpp` files. This allows you and your mates to only read a litle file to fully understand the purpose of your functions. 
+
+2. To document a class/functionin C++ do like this : 
+
+```c++
+/**
+ * This class instantiates a double action. A double action is a sequence of two consecutive actions.
+ * The handle of those actions is encapsulated. There is nothing to do in particular.
+ * A double action is finished if both actions are finished.
+ * A double action fails if at least one of them fails.
+ */
+class Double_Action : public Action
+{
+protected:
+    Action *action1;
+    Action *action2;
+
+public:
+    virtual void start();
+    virtual bool isFinished();
+    virtual bool hasFailed();
+    void doAtEnd() override;
+    Double_Action(float timeout, String name = "Twin", int16_t require = NO_REQUIREMENT);
+};
+```
+
+As you see, with the documentation the class code is fully understandable without great efforts of reflexion. If you want to set up some remarks, notes or warning points inside the documentation, use `@note`, `@see` or `@warning` flags. Furthermore, the functions' names are sufficiently precise to not document them. 
+
+If the function is not understandable only with its code, you can document it inside the class definition like this : 
+
+```c++
+/**
+     * Get the derivative value in x.
+     * @warning be aware of x € [0,duration]
+     * @param x
+     * @return
+     */
+    float df(float x);
+```
+
+As you see, it details which param are expected by the function, details its goal and even its return type using the correct flags. 
+
+3. To document a line, a variable or an enumeration : 
+
+```c++
+/**
+ * Enum containing precisions on movement profile and states. This enum may not be updated.
+ */
+enum MoveProfileName
+{
+    off,      ///< Robot off.
+    brake,    ///< brake order
+    accurate, ///< Precision state good.
+    standard, ///< Standard state, everything good.
+    fast,     ///< Fast profile, concerning when the robot is accelerating and moving faster
+    recalibrating, ///< When the PID and the coder are recalibrating.
+    __NBPROFILES__ ///< counts the number of moving profiles .
+};
+```
+
+As you see, you can document on one line at the end of it. It provides great precision when needed.
+
+4. Document only when necessary. A function named `start()` inside an action class `Action` will start the action on which the function is called. And there is no way that this function do another thing. And you may admit that is really easy to understand and do not necessitate a particular documentation for that. 
+
 ## Unit tests
+
+In order to make your work easier, there are some useful tools at your disposition, like unit test frameworks. Unit test enables you to test each function individually and to make sure that it works properly. For example, let you have defined a function `print(Person person)` that display the person's parameters. In order to make sure that your function works properly you can call unit tests on it. Then, when compiling, your code is directly tested, and errors are raised at the moment a test fails. It enables you to correct your code function by function. You can completely code without any unit test, as they are very hard to set up in a C++ project, but if you have time we strongly recommend you to do it.
+
+If you cannot set up unit tests, we recommend instead to write a mainTest.cpp file where you will test yourself the functionnalities of the code with several `Serial.println("Your test message")`. For example : 
+
+```c++
+/*------------------------------------*/
+/*   TEST 1 : Polynomes operations    */
+/*------------------------------------*/
+
+void PolynomePtrOperation_test()
+{
+  Polynome P1(1.0, 4.0, -1.0, 4.0);
+  Polynome P2(-3.0, 2.0, 1.0);
+  Polynome P12, P11, P11bis, P1_;
+
+  //P12 = Multiplication_ptr(&P1,&P2);
+  P11 = Square(P1);
+  P11bis = Square_ptr(&P1);
+  //P1_ = Derivative_ptr(&P1);
+
+  P1.SerialPrint();
+  P11.SerialPrint();
+  P11bis.SerialPrint();
+  //P11.SerialPrint();
+
+  float x = 1.5847;
+  Serial.println(P11.f(x));
+  Serial.println(P11bis.f(x));
+  Serial.println(P1.f(x) * P1.f(x));
+}
+
+```
+
+This little code example displays the results of each operations directly after doing it. That enables you to verify that the code is working as you expected. 
+
+
+
+# The end word
+
+Congratulations ! You have ended here after reading all this heavy wiki page about how to make a great robotic software ! If you have any precision or modification to add, please do it or if you can't, tell someone to do it ! Enjoy the coding process !!
