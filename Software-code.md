@@ -18,7 +18,7 @@ You may find below the general principles and advice about coding the robot soft
 # Table of contents
 
 - [Setting up you code environment](#setting-up-your-code-environment)
-   - [Why not use Arduino's IDE](#why-not-use-arduino-ide)
+   - [Why not use Arduino's IDE](#arduino)
    - [Installing a code editor](#installing-a-code-editor)
    - [Setting up PlatformIO](#settting-up-platformio)
    - [Install and use git](#install-and-use-git)
@@ -37,7 +37,7 @@ In order to code software for the robot, you have to install a correct component
 
 To set correctly up your coding environment, please follow this tutorial !
 
-## Why not use Arduino's IDE
+## Why not use Arduino's IDE {#arduino}
 
 To be clear, Arduino **is NOT** a programming language. It is a platform "framework" used to universalise the control of number microchips like the Atmega328 embedded in the Arduino nano, uno, ...). The language behind any Arduino project is the C++, and the arduino layer may be seen as an interface between your operating system and the microchip system. This interface is incarned by the `Arduino.h` library embedded in the Arduino IDE. **BUT** we will see that you may **NOT** use the Arduino IDE. 
 
