@@ -18,16 +18,16 @@ You may find below the general principles and advice about coding the robot soft
 # Table of contents
 
 - [Setting up you code environment](#setting-up-your-code-environment)
-   - [Why not use Arduino's IDE](#arduino)
+   - [Why not use Arduino's IDE](#why-not-use-arduinos-ide)
    - [Installing a code editor](#installing-a-code-editor)
-   - [Setting up PlatformIO](#settting-up-platformio)
+   - [Setting up PlatformIO](#setting-up-platformio)
    - [Install and use git](#install-and-use-git)
    - [Create your github account](#create-your-github-account)
 - [Set up your project repository](#set-up-your-project-repository)
 - [Read the already existing code](#read-the-already-existing-code)
-- [Coding in C++](#coding-in-c++)
-   - [General considerations](#general-consideration)
-   - [Good pratices and advice](#good-practices-and-advices)
+- [Coding in C++](#coding-in-c)
+   - [General considerations](#general-considerations)
+   - [Good practices and advice](#good-practices-and-advice)
    - [Documentation](#documentation)
    - [Unit tests](#unit-tests)
 
@@ -37,7 +37,7 @@ In order to code software for the robot, you have to install a correct component
 
 To set correctly up your coding environment, please follow this tutorial !
 
-## Why not use Arduino's IDE{#arduino}
+## Why not use Arduino's IDE 
 
 To be clear, Arduino **is NOT** a programming language. It is a platform "framework" used to universalise the control of number microchips like the Atmega328 embedded in the Arduino nano, uno, ...). The language behind any Arduino project is the C++, and the arduino layer may be seen as an interface between your operating system and the microchip system. This interface is incarned by the `Arduino.h` library embedded in the Arduino IDE. **BUT** we will see that you may **NOT** use the Arduino IDE. 
 
@@ -155,7 +155,7 @@ In this class declaration, you can see that Manager is the class name, and two i
 
 For further information, go on the Internet and have a look to courses on C++. Several ones a greatly written, and may provide you better informations and more precisely. 
 
-## Good pratices and advice
+## Good practices and advice
 
 When you're doing code, the main advice we can give you is **TEST TEST TEST and RETEST** everytime. In order to make it easier to you, you can develop some Unit Tests to make sure your code is doing what is asked and working properly. The second main advice is **DOCUMENT YOUR CODE**. Remember that your code will be reviewed by your mates, and by futures students. If they do not understand your code at first sight when they read it, they will lose a precious time that they will not dedicate to coding itslef. In order to set up correct documentation, please have a look to the next section. 
 
