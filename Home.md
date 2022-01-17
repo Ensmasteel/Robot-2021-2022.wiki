@@ -84,7 +84,7 @@ Last advice but not least : remember that a good electronnics ensure you a good 
 
 The main intelligence of your robot. The software declares what your bot have to do during the matches. This part is also very important during the project, because its kind of coomplex and may requires an adaptation time. In fact, most part ofo the code is already written, and you'll have too adapt it to your use. That implies yoou'll have to read, understand and re-use already written code. And it also implies that every change you make has to be documpented. In that way, the next project team will have minor issues to recode, read and adapt your own one. 
 
-You can find further informations on the [dedicated documentation code](#Software-code) page which includes advice, good pratices, tutorials and more.
+You can find further informations on the [dedicated documentation code](#https://github.com/Ensmasteel/Robot/wiki/Software-code) page which includes advice, good pratices, tutorials and more.
 
 
 ## TODO during the project
