@@ -19,3 +19,46 @@ As you may have read on the wiki's first page, the electronics inside the robot 
 - [The power supply circuit](#the-power-supply-circuit)
 - [The actuator circuit](#the-actuator-circuit)
 - [The sensor circuit](#the-sensor-circuit)
+
+# General considerations about electronics
+
+As you know electronics is the heart of what could make a robot a great one or a total disaster. Good electronics prevent you from power surges, burning out a motor, or basically getting one PCB or a component melted. So in order to get a proper circuit, with good elements at the right place and with the right purpose, please read this wiki !!
+
+### General advice about electronics
+
+1. First, *DO NOT EVER DO WHAT CROSSES YOUR MIND WITHOUT DESIGNING AND VERIFYING IT !* An error is easily done when considerinng electronics circuits...
+2. Before each circuit conception, do a complete sketch and verify each vavriable within the circuit. 
+3. Make it approved by the electro-technician of the laboratory
+4. Add the approved sketch and the component informations into the documentation page which contains all the already done circuits
+5. Create the complete circuit with solded components, and the PCBs to include inside the robot
+6. Test each functionalities of the circuit and make sure it is fully functionnal.
+
+To help you with this task, there are some basics and example of circuits already made by the association's members.
+
+## Basic electronic laws
+
+Suppose you never heard about the Ohm's law, or the Kirshov's laws. Here you can find all you have to know about it. 
+
+
+
+## How to correctly design circuits
+
+## How to design PCBs
+
+## How to correctly solder components
+
+# The general components
+
+# The generally encountered circuits
+
+## The voltage divider bridge
+
+## The current divider bridge
+
+## The H bridge
+
+# The power supply circuit
+
+# The actuator circuit
+
+# The sensor circuit
