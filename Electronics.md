@@ -26,7 +26,7 @@ As you know electronics is the heart of what could make a robot a great one or a
 
 ### General advice about electronics
 
-1. First, *DO NOT EVER DO WHAT CROSSES YOUR MIND WITHOUT DESIGNING AND VERIFYING IT !* An error is easily done when considerinng electronics circuits...
+1. First, ***DO NOT EVER DO WHAT CROSSES YOUR MIND WITHOUT DESIGNING AND VERIFYING IT !*** An error is easily done when considerinng electronics circuits...
 2. Before each circuit conception, do a complete sketch and verify each vavriable within the circuit. 
 3. Make it approved by the electro-technician of the laboratory
 4. Add the approved sketch and the component informations into the documentation page which contains all the already done circuits
