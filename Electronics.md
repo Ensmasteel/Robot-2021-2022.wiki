@@ -53,7 +53,7 @@ The Kirchoff's voltage law states that :
 
 To make it clear, here is a little scheme : 
 
-![Loi des mailles](/images%20documentation/loi_des_mailles.png)
+![Loi des mailles](/images%20documentation/loi_des_mailles.jpg)
 
 ## How to correctly design circuits
 
