@@ -53,7 +53,7 @@ The Kirchoff's voltage law states that :
 
 To make it clear, here is a little scheme : 
 
-![Scheme of Voltage Law](https://github.com/Ensmasteel/Robot/tree/master/images%20documentation/h_bridge.jpg)
+![Voltage Divider](images documentation/diviseur_tension.jpg)
 
 ## How to correctly design circuits
 
