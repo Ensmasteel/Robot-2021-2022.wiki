@@ -40,6 +40,20 @@ To help you with this task, there are some basics and example of circuits alread
 Suppose you never heard about the Ohm's law, or the Kirshov's laws. Here you can find all you have to know about it. 
 
 
+### Kirchoff's laws
+
+The well known kirchoff's laws are the basics to know when doing electronics. They enable you to calculate precisely what voltage and current are currently present in each branch of your circuit. Lets start with the Kirchoff's voltage law.
+
+
+***
+
+The Kirchoff's voltage law states that : 
+
+> The directed sum of the potential differences around any closed loop is zero.
+
+To make it clear, here is a little scheme : 
+
+
 
 ## How to correctly design circuits
 
