@@ -46,14 +46,34 @@ The well known kirchoff's laws are the basics to know when doing electronics. Th
 
 
 ***
+#### The Kirchoff's voltage law
 
 The Kirchoff's voltage law states that : 
 
-> The directed sum of the potential differences around any closed loop is zero.
+> *The directed sum of the potential differences around any closed loop is zero.*
 
 To make it clear, here is a little scheme : 
 
-<img src="./.github/images/loi_des_mailles.jpg" width="100%" alt="Voltage Law Scheme" class="center">
+<img src="https://github.com/Ensmasteel/Robot/blob/master/.github/images/loi_des_mailles.jpg" width="25%" alt="Voltage Law Scheme" class="center">
+
+With this image statement, What we can say its that ***v1 + v2 + v3 - v4 = 0*** in the first loop. Accordingly, in the second loop we can say that ***v3 - v5 = 0***. That said, we have easily calculated <img src="https://render.githubusercontent.com/render/math?math=\color{red}\nu_5"> voltage !
+
+Using this basic law to know what voltage is currently on a device is a **MUST DO**. 
+
+***
+
+#### The Kirchoff's current law 
+
+The Kirchoff's current law states : 
+> *The sum of all arithmetic currents arriving to a node is zero. 
+
+A little scheme to better understand : 
+
+<img src="https://github.com/Ensmasteel/Robot/blob/master/.github/images/Diviseur_de_courant.jpg" width="25%" alt="Current Law Scheme" class="center">
+
+In this case, accordingly to the law, the statement is that i2 + i3 -i1 -i4 = 0. That said, we can now say that i1 + i4 = i2 + i3 ! Thus, combining this law to the precedent one, and the Ohm's law (see below), we can calculate each current !
+
+Knowing how to calculate precisely currents and voltage enable you to correctly dimension circuits and components !!
 
 ## How to correctly design circuits
 
@@ -67,9 +87,15 @@ To make it clear, here is a little scheme :
 
 ## The voltage divider bridge
 
+<img src="https://github.com/Ensmasteel/Robot/blob/master/.github/images/diviseur_tension.jpg" width="25%" alt="Voltage Divider Scheme" class="center">
+
 ## The current divider bridge
 
+<img src="https://github.com/Ensmasteel/Robot/blob/master/.github/images/diviseur_courant.jpg" width="25%" alt="Current Divider Scheme" class="center">
+
 ## The H bridge
+
+<img src="https://github.com/Ensmasteel/Robot/blob/master/.github/images/h_bridge.jpg" width="25%" alt="H Bridge Scheme" class="center">
 
 # The power supply circuit
 
