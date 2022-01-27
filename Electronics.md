@@ -75,6 +75,21 @@ In this case, accordingly to the law, the statement is that i2 + i3 -i1 -i4 = 0.
 
 Knowing how to calculate precisely currents and voltage enable you to correctly dimension circuits and components !!
 
+*** 
+
+### Ohm's Law 
+
+The Ohm's law enables you to connect voltage and current through a resistor. Let we have a current i, a voltage U and a resistor R. Then the Ohm's law states that : 
+> *The voltage at bounds of the resistor is the current by the resistance.*
+
+With a little scheme to make it easier : 
+
+<img src="https://github.com/Ensmasteel/Robot/blob/master/.github/images/loi_ohm.jpg" width="25%" alt="Ohm's Law Scheme" class="center">
+
+In this case this law is modeled by : U = R.i . Combining this law with the two precedent laws enables you to completely dimension circuits !
+
+Now you know the laws, lets talk about designing circuits ! If you don't know anything about the general components in electronics, please have a look to [the dedicated section below](#the-general-components)
+
 ## How to correctly design circuits
 
 ## How to design PCBs
