@@ -114,11 +114,34 @@ The new difficulty will be thinking about the wires and connections between elem
 
 # The general components
 
-This section is designed to present some of the generally encountered components. 
+This section is designed to present some of the generally encountered components and they purpose.
+
+## Resistors
+
+The basic component is the resistor. Its a passive component that purpose is to protect other component from high current thanks to it heat dissipation capacity. Moreover, its a basic component used to divide and adapt voltage for other component that are more fragile. The resistance is usually noted R and its unit is the Ohm (noted with a big Omega).
+
+## Capacitors
+
+Another basic component is the capacitor. Its main purpose is to stock energy and protect components from current peaks. The capacity of a capacitor is usually noted C and its unit is the Farad (F). There are different categories of capacitors, distinguished by their technology and capacities : 
+
+- The ceramic ones, the most little capacitors
+- The chemical ones, bigger and safer
+- The electrolytic ones
+- And others
+
+
+## Inductors 
+
+The inductors works as a high voltage generators inside circuits, and also as a protection against some high voltage fraquency when used as a filter. Some other usages are possible when you consider the magnetic power of those components. 
+
 
 # The generally encountered circuits
 
+Some circuits are usually used and well documented on the Internet, but we chose to described them anyway. You may find them on already designed circuits for previous robots.
+
 ## The voltage divider bridge
+
+A usually used circuit is the voltage divider bridge. Its purpose, as its name indicates, is to divide voltage 
 
 <img src="https://github.com/Ensmasteel/Robot/blob/master/.github/images/diviseur_tension.jpg" width="25%" alt="Voltage Divider Scheme" class="center">
 
