@@ -92,11 +92,29 @@ Now you know the laws, lets talk about designing circuits ! If you don't know an
 
 ## How to correctly design circuits
 
+To design good circuits asks a lot of patience and precision. As an advice, you may follow this list of attention points that have to be done conscientiously : 
+
+1. Defining the purpose of your circuit : is it a power supply circuit? An actuator one? What amount of current do it requires? Those questions are example of what you have to ask yourself before starting designing circuits. 
+2. Read the docs ! Reading the technical documentation given with your components is a **MUST DO**. In fact, the documentation gives you a lot of recommendations about circuit and using the component. As an example, the Traco power's doc indicates that the Traco components have to be set with a capacitor to protect the component from current peak !
+3. Make a scheme and verifiy each component and value ! Calculating current and voltage in each loop and component will prevent you from a lot of basic errors. You can also make the scheme verified by a pro if necessary.
+4. Once your scheme is correct and verified, make you PCB (see the section below for further informations)
+
+
 ## How to design PCBs
+
+**WARNING** : Before designing PCBs be sure you have followed the previous section in order to make correct circuits schemes !
+
+Once you have correct circuits, you'll want to make PCBs for your robot. In order to make it easier, we use [CircuitMaker](https://circuitmaker.com/). This software is very powerful and free to use, but if you have another soft you can also use it ! Do not forget seeing the tutorials about the soft, and start designing you PCBs with it ! 
+
+The new difficulty will be thinking about the wires and connections between elements and cards. Moreover, you'll have to think about component heating! A lot of parameters to think about, but you'll can handle it for sure !
 
 ## How to correctly solder components
 
+
+
 # The general components
+
+This section is designed to present some of the generally encountered components. 
 
 # The generally encountered circuits
 
