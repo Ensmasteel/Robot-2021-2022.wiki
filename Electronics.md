@@ -141,19 +141,43 @@ Some circuits are usually used and well documented on the Internet, but we chose
 
 ## The voltage divider bridge
 
-A usually used circuit is the voltage divider bridge. Its purpose, as its name indicates, is to divide voltage 
-
+A usually used circuit is the voltage divider bridge. Its purpose, as its name indicates, is to divide voltage. This is usually used when entry voltage is too high for further components in the circuit. Here is a little scheme to fully understant how it works :
+ 
 <img src="https://github.com/Ensmasteel/Robot/blob/master/.github/images/diviseur_tension.jpg" width="25%" alt="Voltage Divider Scheme" class="center">
+
+On that Scheme, we have U the voltage of the entire system, U1 and U2, I the current. Note that the current on the exiting branch is 0. So, using the precedent laws we have : 
+
+> With the Kirchoff's voltage law : U = U1 + U2 ; With the Ohm's law : U = I*(R1 + R2), U1 = I*R1 and U2 = I*R2 ; Combining all we have : I = U/(R1+R2) and then U2 = I*R2 = U * (R2/(R1 + R2)) 
+
+So we can calculate the output voltage. As you may have noticed, in this case the output current is null. But in real, we don't have a null current because we need it to power some other components. In that case, the equivalent resistor is Req = (R2 * R3)/(R2 + R3). And if R2 << R3 then Req ~ R2, so we have approximately the same behavior than with the non charged circuit. 
+
+***
+*REMEMBER* that if you need to adapt voltage to a precise component, you have to choose a resistor R2 that is negligeable in front of the charge's resistance. 
+***
 
 ## The current divider bridge
 
+Less frequent but not unused, the current divider bridge enables you to control the input current. Here is a little scheme : 
+
 <img src="https://github.com/Ensmasteel/Robot/blob/master/.github/images/diviseur_courant.jpg" width="25%" alt="Current Divider Scheme" class="center">
+
+So, using the same laws as before : 
+
+> With the Kirchoff's voltage law : U1 = U2 = U ; With the Kirchoff's current law : I = I1 + I2 ; With the Ohm's law : Uk = Ik * Rk ; Combining all this : I = I1 + I2 = U*(1/R1 + 1/R2) = U (R1 + R2)/(R1*R2). So I1 = I * R2/(R1 + R2) and I2 = I * R1/(R1+R2) 
+
+We are now able to calculate precisely the current in a circuit branch. We then can adapt the resistance of each branch to be sure the current in that branch is the target one. 
+ 
 
 ## The H bridge
 
+The H-Bridge is especially used in motor power supply circuit because it can invert the current direction. We have the scheme below. 
+
 <img src="https://github.com/Ensmasteel/Robot/blob/master/.github/images/h_bridge.jpg" width="25%" alt="H Bridge Scheme" class="center">
 
+On that scheme we see that if two opposite interruptors are closed, the current is one way, and when we switch, the current goes the other way. That said, we invert the current direction in the charge (in our case the motor), so it run backward or forward when we need it !
+
 # The power supply circuit
+
 
 # The actuator circuit
 
